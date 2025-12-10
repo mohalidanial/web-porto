@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhavara Visual — Static</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-image: url('Assets/new\ background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    .layer {
+      background-color: rgba(51, 49, 49, 0.55);
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="text-gray-900 antialiased">
+
+<div class="layer">
+
+  <!-- HEADER -->
+  <header class="border-b bg-black bg-opacity-10 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between text-white">
+
+      <!-- Logo + Nama -->
+      <div class="flex items-center space-x-3">
+        <img src="Assets/LOGO FIX BANGET.png" class="w-12 h-12 object-contain drop-shadow-lg">
+        <div>
+          <h1 class="font-extrabold text-lg">Nhavara Visual</h1>
+          <p class="text-xs text-gray-300">Creative visuals & social</p>
+        </div>
+      </div>
+
+      <!-- Navbar -->
+      <nav class="hidden md:flex items-center space-x-6 text-sm text-gray-200">
+        <a href="#about" class="hover:text-white">Tentang Kami</a>
+        <a href="#services" class="hover:text-white">Layanan</a>
+        <a href="#portfolio" class="hover:text-white">Portfolio</a>
+        <a href="#contact" class="px-4 py-2 bg-white text-black rounded-md hover:bg-gray-200">Hubungi Kami</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center text-white">
+    <div>
+      <p class="text-sm uppercase tracking-wide text-white-300 font-semibold">Nhavara Visual</p>
+      <h2 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight">Photography & Videography</h2>
+      <p class="mt-6 text-gray-200">Kami membantu bisnis dan kreator membangun visual yang kuat melalui konten foto dan video yang berkualitas.</p>
+
+      <div class="mt-8 flex gap-4">
+        <a href="#portfolio" class="px-5 py-3 bg-white text-black rounded-lg">Our Portfolio</a>
+        <a href="#services" class="px-5 py-3 border rounded-lg text-white">Our Services</a>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="rounded-2xl overflow-hidden shadow-2xl">
+        <img src="Assets/shoot event.PNG" class="w-full h-96 object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-16 text-white">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-2xl font-bold">Layanan kami</h3>
+        <p class="mt-3 text-gray-300">Kami membantu Anda mengabadikan momen penting dan membangun citra visual profesional.</p>
+      </div>
+
+      <!-- Services -->
+      <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6" id="services">
+        <div class="bg-white bg-opacity-20 backdrop-blur p-5 rounded-xl">
+          <div class="font-semibold">Foto Wisuda</div>
+          <p class="text-gray-200 mt-1">Dokumentasi momen kelulusan yang berkesan.</p>
+        </div>
+        <div class="bg-white bg-opacity-20 backdrop-blur p-5 rounded-xl">
+          <div class="font-semibold">Video Cinematic</div>
+          <p class="text-gray-200 mt-1">Storytelling visual penuh emosi.</p>
+        </div>
+        <div class="bg-white bg-opacity-20 backdrop-blur p-5 rounded-xl">
+          <div class="font-semibold">Prewedding & Couple</div>
+          <p class="text-gray-200 mt-1">Nuansa romantis & elegan.</p>
+        </div>
+        <div class="bg-white bg-opacity-20 backdrop-blur p-5 rounded-xl">
+          <div class="font-semibold">Personal Use</div>
+          <p class="text-gray-200 mt-1">Untuk portfolio, bisnis, CV, dan sosial media.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="border-t bg-black bg-opacity-20 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 py-16 text-white">
+      <h3 class="text-2xl font-bold mb-8">Portofolio</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Personal.PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Personal Use</div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Branding.PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Personal Branding</div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Grad.PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Foto Wisuda</div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Couple (1).PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Couple</div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Couple (2).PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Foto Wisuda</div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-white bg-opacity-20 backdrop-blur flex flex-col">
+          <img src="Assets/Prewed.PNG" class="w-full h-64 object-cover" />
+          <div class="p-4 font-semibold flex-grow">Prewedding</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="bg-white bg-opacity-20 backdrop-blur rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between text-white">
+      <div>
+        <h4 class="text-xl font-bold">Ingin hasil visual yang berkualitas?</h4>
+        <p class="text-gray-200 mt-2">Sampaikan konsep Anda, dan kami akan membentuk paket yang sesuai.</p>
+      </div>
+      <a href="#contact" class="mt-6 md:mt-0 px-6 py-3 bg-white text-black rounded-lg">Hubungi kami</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-black bg-opacity-30 backdrop-blur text-white">
+    <div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <div class="font-bold">Nhavara Visual</div>
+        <p class="text-gray-300 text-sm mt-2">Photography & Videography.</p>
+      </div>
+      <div>
+        <div class="font-semibold">Contact</div>
+        <p class="text-gray-300 text-sm mt-2">Email: nhavaravisual@gmail.com</p>
+        <p class="text-gray-300 text-sm">IG: @nhavaravisual</p>
+      </div>
+      <div>
+        <div class="font-semibold">Follow</div>
+        <div class="mt-3 flex gap-4 text-gray-300 text-sm">
+          <a href="#" class="hover:text-white">Instagram</a>
+          <a href="#" class="hover:text-white">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-gray-700 py-6 text-center text-gray-400 text-sm">
+      © 2025 Nhavara Visual
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
